@@ -1,0 +1,37 @@
+{
+  "name": "windsor-ecommerce",
+  "displayName": "Windsor.ai for E-commerce",
+  "version": "0.1.0",
+  "description": "Report on and update your stores, marketplaces and shopping feeds from Claude through Windsor.ai: Shopify, Amazon Seller Central, WooCommerce, BigCommerce, Klaviyo and Google Merchant Center. Ask about sales, orders, average order value, top products, stock, Amazon sales by ASIN, Merchant Center product issues and Klaviyo revenue. Update Shopify products and inventory, fulfill orders, create and end discounts, manage collections and tags, update Amazon listings and prices, update WooCommerce products and orders and create coupons, create Klaviyo flows and change their status, and add, update and delete Google Merchant Center products.",
+  "author": {
+    "name": "Windsor.ai",
+    "email": "support@windsor.ai",
+    "url": "https://windsor.ai"
+  },
+  "repository": "https://github.com/windsor-ai/claude-windsor-ecommerce-plugin",
+  "homepage": "https://windsor.ai",
+  "documentationUrl": "https://github.com/windsor-ai/claude-windsor-ecommerce-plugin#readme",
+  "supportUrl": "https://windsor.ai/contact-us/",
+  "privacyPolicyUrl": "https://windsor.ai/privacy-statement/",
+  "termsOfServiceUrl": "https://windsor.ai/terms-of-service/",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "ecommerce",
+    "online-store",
+    "sales",
+    "orders",
+    "inventory",
+    "product-feed",
+    "shopify",
+    "amazon-seller-central",
+    "woocommerce",
+    "bigcommerce",
+    "klaviyo",
+    "google-merchant-center",
+    "shopping",
+    "email-marketing",
+    "agency",
+    "mcp"
+  ],
+  "license": "MIT"
+}

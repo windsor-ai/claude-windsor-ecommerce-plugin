@@ -1,0 +1,15 @@
+{
+  "name": "windsor-ecommerce",
+  "owner": {
+    "name": "Windsor.ai"
+  },
+  "description": "Windsor.ai for E-commerce: report on and update Shopify, Amazon Seller Central, WooCommerce, BigCommerce, Klaviyo and Google Merchant Center from Claude.",
+  "plugins": [
+    {
+      "name": "windsor-ecommerce",
+      "displayName": "Windsor.ai for E-commerce",
+      "description": "Report on and update your stores, marketplaces and shopping feeds from Claude through Windsor.ai: Shopify, Amazon Seller Central, WooCommerce, BigCommerce, Klaviyo and Google Merchant Center. Ask about sales, orders, average order value, top products, stock, Amazon sales by ASIN, Merchant Center product issues and Klaviyo revenue. Update Shopify products and inventory, fulfill orders, create and end discounts, manage collections and tags, update Amazon listings and prices, update WooCommerce products and orders and create coupons, create Klaviyo flows and change their status, and add, update and delete Google Merchant Center products.",
+      "source": "./"
+    }
+  ]
+}
