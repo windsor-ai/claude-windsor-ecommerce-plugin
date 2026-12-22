@@ -5,8 +5,8 @@ description: Report, rank, compare, and trend e-commerce performance across Shop
 
 # E-commerce insights
 
-Read live e-commerce data from Shopify, Amazon Seller Central, WooCommerce, BigCommerce, Klaviyo, and Google Merchant Center through Windsor.ai and turn it
-into a clear report, ranking, comparison, or trend. The main connector ids for this area are shopify, amazon_sp (Amazon Seller Central), woocommerce, bigcommerce, klaviyo, google_merchant. This server serves only these six stores, marketplaces and feeds.
+Read e-commerce data from Shopify, Amazon Seller Central, WooCommerce, BigCommerce, Klaviyo, and Google Merchant Center through Windsor.ai and turn it
+into a clear report, ranking, comparison, or trend. The main connector ids for this area are shopify, amazon_sp (Amazon Seller Central), woocommerce, bigcommerce, klaviyo, google_merchant. This plugin's server serves only these six stores, marketplaces and feeds; for others, point the user to the main Windsor.ai plugin or connector.
 
 ## Stay in scope
 - Use this skill for metrics, rankings, comparisons, trends, and breakdowns of orders, revenue, average order value, units, refunds, top products, listing and product-feed status, and email-flow performance, by store or marketplace account, order, product or listing, or email flow.

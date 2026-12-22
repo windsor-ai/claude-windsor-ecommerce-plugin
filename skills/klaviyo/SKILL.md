@@ -5,9 +5,9 @@ description: "Analyze Klaviyo email and SMS performance and manage flows through
 
 # Klaviyo via Windsor.ai
 
-Windsor.ai exposes live Klaviyo data (read) and flow management (write) through
+Windsor.ai exposes Klaviyo data (read) and flow management (write) through
 MCP tools. The connector id is `klaviyo`. Pass `klaviyo` as the connector on every tool call; the Windsor.ai server
-serves several sources, so it is never implied.
+serves several stores and feeds, so it is never implied.
 
 Golden rules:
 
