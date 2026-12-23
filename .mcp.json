@@ -2,6 +2,6 @@
   "windsor-ecommerce": {
     "type": "http",
     "url": "https://mcp.windsor.ai/ecommerce/",
-    "description": "Windsor.ai for E-commerce: Shopify, Amazon Seller Central, WooCommerce, BigCommerce, Klaviyo and Google Merchant Center data and write actions"
+    "description": "Windsor.ai for E-commerce: Google Merchant Center, Amazon Seller Central, Shopify, WooCommerce, Klaviyo and BigCommerce data and write actions"
   }
 }

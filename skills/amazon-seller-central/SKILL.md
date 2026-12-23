@@ -1,6 +1,6 @@
 ---
 name: amazon-seller-central
-description: Analyze Amazon Seller Central sales and update listings through Windsor.ai. Use when the user asks about Amazon sales, orders, units, revenue, sessions or conversion by ASIN or SKU, inventory, or listing quality, or wants to update the title, description, bullet points, price, Amazon Business price, quantity discounts or images of an existing listing. Do not use for Amazon Ads (not served here) or other stores.
+description: Analyze Amazon Seller Central sales and update listings through Windsor.ai. Use when the user asks about Amazon sales, orders, units, revenue, sessions or conversion by ASIN or SKU, inventory, or listing quality, or wants to update the title, description, bullet points, price, Amazon Business price, quantity discounts or images of an existing listing. Do not use for Amazon Ads spend and campaigns (not served by this plugin; point the user to the Windsor.ai for Paid Media plugin or the main Windsor.ai plugin) or other stores.
 ---
 
 # Amazon Seller Central via Windsor.ai

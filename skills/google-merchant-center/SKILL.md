@@ -1,18 +1,17 @@
 ---
 name: google-merchant-center
-description: Analyze and update Google Merchant Center products through Windsor.ai. Use when the user asks about their Merchant Center product feed or Shopping results (clicks, impressions and CTR by product, category or product type, counts of active, disapproved, pending and expiring products by destination and country, which products are disapproved or demoted and why, price benchmarks and suggested prices, click potential, competitor domains and top merchants in a category, product attributes such as availability, GTIN or brand, or data sources), or wants to change a product, for example update a title, price, availability or another attribute, pause a product, add or delete a product, or create an API data source. Do not use for Shopping ad spend or ROAS (those come from Google Ads, not Merchant Center), other platforms (e.g. Amazon), or writing product copy that is not applied to a connected account.
+description: Analyze and update Google Merchant Center products through Windsor.ai. Use when the user asks about their Merchant Center product feed or Shopping results (clicks, impressions and CTR by product, category or product type, counts of active, disapproved, pending and expiring products by destination and country, which products are disapproved or demoted and why, price benchmarks and suggested prices, click potential, competitor domains and top merchants in a category, product attributes such as availability, GTIN or brand, or data sources), or wants to change a product, for example update a title, price, availability or another attribute, pause a product, add or delete a product, or create an API data source. Do not use for Shopping ad spend or ROAS (those come from Google Ads, which this plugin does not serve; point the user to the Windsor.ai for Paid Media plugin or the main Windsor.ai plugin), other platforms (e.g. Amazon), or writing product copy that is not applied to a connected account.
 ---
 
 # Google Merchant Center via Windsor.ai
 
 Windsor.ai pulls Google Merchant Center product feed and Shopping data, and
 can change products in the connected account. The connector id is `google_merchant`. Pass `google_merchant` as the connector on every tool call; the Windsor.ai server
-serves several sources, so it is never implied.
+serves several stores and feeds, so it is never implied.
 
 This connector has **no Google Ads Shopping campaign data**. Ad spend and
-ROAS come from Google Ads (`google_ads`), which this server may not serve:
-if `get_connectors` does not list it, point the user to the main Windsor.ai
-plugin or connector. It reads
+ROAS come from Google Ads, which this plugin does not serve: point the user
+to the Windsor.ai for Paid Media plugin or the main Windsor.ai plugin. It reads
 the product feed and Shopping performance, and it can update, pause, add and
 delete products through API data sources (section 3). It does not edit a feed
 file, feed rules, promotions, or shipping and tax settings.
@@ -89,9 +88,12 @@ Merchant Center specifics to respect:
   it varied over a historical date range.
 - Product status is returned as **counts** per reporting context (for
   example SHOPPING_ADS or FREE_LISTINGS) and country: active, disapproved,
-  pending and expiring. The Issues fields say which products are affected
-  and why. If the user names the product and the attribute to fix,
-  and `update_product` can change it, offer to make the change (section 3).
+  pending and expiring. The Product Issues fields (`product_issue_code`,
+  `product_issue_severity`, `product_issue_detail` and the others) say which
+  products are affected and why, one row per issue of one product with the
+  fix; read them with `product_id` and `product_title` to name the affected
+  products. If the user names the
+  product and the attribute to fix, and `update_product` can change it, offer to make the change (section 3).
 - Issue severity is DISAPPROVED, DEMOTED or PENDING per product, and
   DISAPPROVED, DEMOTED or NOT_IMPACTED (a warning) in the account summary.
   The resolution fields say who resolves an issue: MERCHANT_ACTION or
